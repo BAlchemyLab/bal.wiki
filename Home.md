@@ -11,7 +11,7 @@
 ``curl http://localhost:5000/nodes``
 * ``/nodes/register`` [POST] -- add node to slaves list in master node. For ex.: 
 curl -s -X POST -H 'Content-Type: application/json' -d '{"nodes": ["http://localhost:5001"]}' http://localhost:5000/nodes/register
-* ``/nodes`` [GET] -- clear list of slave nodes in master node. For ex:
+* ``/nodes`` [DELETE] -- clear list of slave nodes in master node. For ex:
 ``curl -s -X DELETE -H Content-Type: application/json http://localhost:5000/nodes``
 * ``/nodes/resolve`` [GET] -- run the consensus machinery by master node on slave nodes. For ex.:
 ``curl -s http://localhost:5000/nodes/resolve
