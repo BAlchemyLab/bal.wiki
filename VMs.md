@@ -7,4 +7,4 @@ VM images:
 
 The passwords for user 'user' is 'qwerty' and for superuser 'root' &#8210; '123456'.
 
-The 'user's runtime environment configured to run the preinstalled github's clone of toolkit repositories located in the ``~user/BAlchemyLab`` directory.
+The 'user's runtime environment configured to run tools in preinstalled github's clones of toolkit repositories located in the ``~user/BAlchemyLab`` directory.
