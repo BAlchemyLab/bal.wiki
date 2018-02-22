@@ -1,31 +1,15 @@
 # Welcome to the Block[Chain] Alchemy Laboratory Framework wiki!
 
-## REST API
-* ``/mine`` [GET] -- mining of new block and placing them to chain of the current node. For example:
-```
-curl -s http://localhost:5000/mine
-```
-* ``/transactions/new`` [POST] -- making of new transaction. For example:
-```
-curl -s -X POST -H 'Content-Type: application/json' -d '{"sender": "", "recipient": "a04434638886485ab60be72e8cb04069", "amount": 10}' http://localhost:5001/transactions/new
-```
-* ``/chain`` [GET] -- get current state of chain of blocks from this node. For example:
-```
-curl -s http://localhost:5000/chain
-```
-* ``/nodes`` [GET] -- get list of slave nodes connected to master node. For example:
-```
-curl http://localhost:5000/nodes
-```
-* ``/nodes/register`` [POST] -- add node to slaves list in master node. For example: 
-```
-curl -s -X POST -H 'Content-Type: application/json' -d '{"nodes": ["http://localhost:5001"]}' http://localhost:5000/nodes/register
-```
-* ``/nodes`` [DELETE] -- clear list of slave nodes in master node. For example:
-```
-curl -s -X DELETE -H Content-Type: application/json http://localhost:5000/nodes
-```
-* ``/nodes/resolve`` [GET] -- run the consensus machinery by master node on slave nodes. For example:
-```
-curl -s http://localhost:5000/nodes/resolve
-```
+## Motivation
+
+The goal of the project "Block[Chain] Alchemy Lab" ‒ creation of a toolkit for educational and research activities for chain-related tasks. This toolkit consist from programming framework and tools for modelling different blockchain and not only blockchain (indicated by the optionality of "chain") environments. Programming framework oriented to flexibility and possibility of changing different layers of architecture: consensus machinery, storage systems, transaction transport, smart contract implementation, etc.
+
+## Framework implemenation
+
+At present, the implemented Python framework consists of classes:
+
+* BaseBlockChain with a basic blockchain functionality.
+* POWBlockChain ‒ classical Proof Of Work (POW) blockchain with possibility of difficulty level setting.
+* QuantumBlockChain ‒ blockchain with a Proof Of Infrastructure (POI) based on Quantum Key Distribution (QKD) technology.
+
+The utiltity blockchain.py implements [CLI](https://github.com/BAlchemyLab/bal/wiki/CLI) for nodes running and [REST API](https://github.com/BAlchemyLab/bal/wiki/REST-API) for handling of requests to nodes. 
