@@ -1,6 +1,6 @@
 ## Virtual machines
 
-VM images:
+VM images with specialized for quantum network [NauLinux QNet](http://www.naulinux.ru/En) distribution:
 
 * [KVM image](http://naulinux.ru/static/stash/BAL/NauLinux-BAL-7.3.qcow2) [(SHA256SUM)](http://naulinux.ru/static/stash/BAL/NauLinux-BAL-7.3.qcow2.SHA256SUM)
 * [VirtualBox image](http://naulinux.ru/static/stash/BAL/NauLinux-BAL-7.3.ova) [(SHA256SUM)](http://naulinux.ru/static/stash/BAL/NauLinux-BAL-7.3.ova.SHA256SUM)
