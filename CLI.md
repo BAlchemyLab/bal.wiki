@@ -14,3 +14,7 @@ The main tools for running of nodes is ``blockchain.py`` utility. It's implement
 ```
 For QuantumBlockChain, the [keyworker](https://github.com/BAlchemyLab/qnet/tree/master/keyworker) service must be started.
 
+## Examples
+    * `$ pipenv run python blockchain.py` 
+    * `$ pipenv run python blockchain.py -p 5001 -d pow.db -v pow:2`
+    * `$ pipenv run python blockchain.py --db quant.db --variant quant --port 5002`
