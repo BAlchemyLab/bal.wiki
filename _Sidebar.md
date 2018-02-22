@@ -1,5 +1,5 @@
 * [Block[Chain] Framework](https://github.com/BAlchemyLab/bal/wiki/)
 * [REST API](https://github.com/BAlchemyLab/bal/wiki/REST-API)
-* [CLI](https://github.com/BAlchemyLab/bal/wiki/REST-API)
+* [CLI](https://github.com/BAlchemyLab/bal/wiki/CLI)
 * [QKD related tools](https://github.com/BAlchemyLab/qnet/wiki/)
 * [VMs](https://github.com/BAlchemyLab/bal/wiki/VMs)
