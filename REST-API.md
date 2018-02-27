@@ -22,7 +22,6 @@ curl -s -X POST -H 'Content-Type: application/json' -d '{"nodes": ["http://local
 ```
 curl -s -X POST -H 'Content-Type: application/json' -d '{"nodes": [{"address":"http://localhost:5001","keyworker_id":0}]}' http://localhost:5000/nodes/register
 ```
-```
 * For Quantum variant ``/keyworker/register`` [POST] -- add keyworker url and id. For example: 
 ```
 curl -s -X POST -H 'Content-Type: application/json' -d '{"keyworkers": [{"address":"http://localhost:55554","id":0}]}' http://localhost:5000/keyworker/register
