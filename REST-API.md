@@ -14,9 +14,18 @@ curl -s http://localhost:5000/chain
 ```
 curl http://localhost:5000/nodes
 ```
-* ``/nodes/register`` [POST] -- add node to slaves list in master node. For example: 
+* For POW variant ``/nodes/register`` [POST] -- add node to slaves list in master node. For example: 
 ```
 curl -s -X POST -H 'Content-Type: application/json' -d '{"nodes": ["http://localhost:5001"]}' http://localhost:5000/nodes/register
+```
+* For Quantum variant ``/nodes/register`` [POST] -- add node to slaves list in master node and associate with keyworker. For example: 
+```
+curl -s -X POST -H 'Content-Type: application/json' -d '{"nodes": [{"address":"http://localhost:5001","keyworker_id":0}]}' http://localhost:5000/nodes/register
+```
+```
+* For Quantum variant ``/keyworker/register`` [POST] -- add keyworker url and id. For example: 
+```
+curl -s -X POST -H 'Content-Type: application/json' -d '{"keyworkers": [{"address":"http://localhost:55554","id":0}]}' http://localhost:5000/keyworker/register
 ```
 * ``/nodes`` [DELETE] -- clear list of slave nodes in master node. For example:
 ```
