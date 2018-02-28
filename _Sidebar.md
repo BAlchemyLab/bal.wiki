@@ -3,3 +3,4 @@
 * [CLI](https://github.com/BAlchemyLab/bal/wiki/CLI)
 * [QKD related tools](https://github.com/BAlchemyLab/qnet/)
 * [VMs](https://github.com/BAlchemyLab/bal/wiki/VMs)
+* [Community](https://github.com/BAlchemyLab/bal/wiki/Community)
