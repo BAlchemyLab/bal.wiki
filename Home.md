@@ -12,4 +12,6 @@ At present, the implemented Python framework consists of classes:
 * POWBlockChain ‒ classical Proof Of Work (POW) blockchain with possibility of difficulty level setting.
 * QuantumBlockChain ‒ blockchain with a Proof Of Infrastructure (POI) based on Quantum Key Distribution (QKD) technology.
 
-The utiltity blockchain.py implements [CLI](https://github.com/BAlchemyLab/bal/wiki/CLI) for nodes running and handling of [REST API](https://github.com/BAlchemyLab/bal/wiki/REST-API) requests to nodes. 
+The utiltity blockchain.py implements [CLI](https://github.com/BAlchemyLab/bal/wiki/CLI) for nodes running and handling of [REST API](https://github.com/BAlchemyLab/bal/wiki/REST-API) requests to nodes.
+
+For network modelling using [mininet](http://mininet.org) framework for which implemented module with support of blockchain node [classes](https://github.com/BAlchemyLab/bal/wiki/Mininet-network-modelling).
