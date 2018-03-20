@@ -26,6 +26,10 @@ curl -s -X POST -H 'Content-Type: application/json' -d '{"nodes": [{"address":"h
 ```
 curl -s -X POST -H 'Content-Type: application/json' -d '{"keyworkers": [{"address":"http://localhost:55554","id":0}]}' http://localhost:5000/keyworker/register
 ```
+* ``/keyworker`` [DELETE] -- clear list of keyworkers in master node. For example:
+```
+curl -s -X DELETE -H Content-Type: application/json http://localhost:5000/keyworker
+```
 * ``/nodes`` [DELETE] -- clear list of slave nodes in master node. For example:
 ```
 curl -s -X DELETE -H Content-Type: application/json http://localhost:5000/nodes
