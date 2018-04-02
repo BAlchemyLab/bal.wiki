@@ -2,6 +2,6 @@
 * [REST API](https://github.com/BAlchemyLab/bal/wiki/REST-API)
 * [CLI](https://github.com/BAlchemyLab/bal/wiki/CLI)
 * [QKD related tools](https://github.com/BAlchemyLab/qnet/)
-* [Mininet network modelling](https://github.com/BAlchemyLab/bal/wiki/Mininet-network-modelling)
+* [Mininet network modeling](https://github.com/BAlchemyLab/bal/wiki/Mininet-network-modeling)
 * [VMs](https://github.com/BAlchemyLab/bal/wiki/VMs)
 * [Community](https://github.com/BAlchemyLab/bal/wiki/Community)
