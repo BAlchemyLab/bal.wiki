@@ -16,3 +16,21 @@ POWNode is a BCNode that is running an POWBlockChain.
 
 ## QNode
 QNode is a BCNode that is running an QuantumBlockChain application.
+
+# Blockchain Mininet network modelling
+
+Mininet's custom setup for BAL classes balmn.py add several types of hosts:
+* btc -- bcnode.BtcNode
+* eth -- bcnode.EthNode
+* pow -- bcnode.POWNode
+* qkd -- bcnode.QNode
+
+For example:
+```
+mn --custom=balmn.py --host=btc
+```
+
+Testing:
+```
+./bcmn_test.py [host_type]
+```
