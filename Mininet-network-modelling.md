@@ -19,7 +19,7 @@ QNode is a BCNode that is running an QuantumBlockChain application.
 
 # Blockchain Mininet network modelling
 
-Mininet's custom setup for BAL classes balmn.py add several types of hosts:
+Mininet's custom setup for BAL classes [balmn.py](https://github.com/BAlchemyLab/bal/blob/master/balmn.py) add several types of hosts:
 * btc -- bcnode.BtcNode
 * eth -- bcnode.EthNode
 * pow -- bcnode.POWNode
@@ -30,7 +30,11 @@ For example:
 mn --custom=balmn.py --host=btc
 ```
 
-Testing:
+Testing -- creating of simple network topology (2 nodes connected to single switch), starting of servers, running of simple clients tests, switching to Mininet's CLI, stopping of servers after exiting from CLI:
 ```
 ./bcmn_test.py [host_type]
+
+For example:
+
+./bcmn_test.py pow
 ```
