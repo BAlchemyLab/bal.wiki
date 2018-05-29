@@ -2,8 +2,8 @@
 
 VM images with specialized for quantum network [NauLinux QNet](http://www.naulinux.ru/En) distribution:
 
-* [KVM image](http://naulinux.ru/static/stash/BAL/NauLinux-BAL-7.3.qcow2) [(SHA256SUM)](http://naulinux.ru/static/stash/BAL/NauLinux-BAL-7.3.qcow2.SHA256SUM)
-* [VirtualBox image](http://naulinux.ru/static/stash/BAL/NauLinux-BAL-7.3.ova) [(SHA256SUM)](http://naulinux.ru/static/stash/BAL/NauLinux-BAL-7.3.ova.SHA256SUM)
+* [KVM image](http://91.151.181.167/static/Projects/BAL/NauLinux_QNet-7.5-20180527-gnome.qcow2) [(SHA256SUM)](http://91.151.181.167/static/Projects/BAL/NauLinux_QNet-7.5-20180527-gnome.qcow2.SHA256SUM)
+* [VirtualBox image](http://91.151.181.167/static/Projects/BAL/NauLinux_QNet-7.5-20180527-gnome.ova) [(SHA256SUM)](http://91.151.181.167/static/Projects/BAL/NauLinux_QNet-7.5-20180527-gnome.ova.SHA256SUM)
 
 The passwords for user 'user' is 'qwerty' and for superuser 'root' &#8210; '123456'.
 
